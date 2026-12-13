@@ -1,11 +1,11 @@
 The SDK mods I've made for Willow2 Games. Requirements are only listed if any exist.
-
-## Loot Midget World
-### Tags: enemy
+### Loot Midget World
+  - Tags: enemy
   - Every container that has a loot enemy version, will spawn as the loot enemy variant.
-  - [Package Loader](https://bl-sdk.github.io/willow2-mod-db/mods/packageloader/)
-## Limitless
-### Tags: cheat
+  - Requirements:
+    [Package Loader](https://bl-sdk.github.io/willow2-mod-db/mods/packageloader/)
+### Limitless
+  - Tags: Cheat
   - Customizable amounts of points able to put in skills, points COMs give, and skill points
 
 ## Upcoming mods:
