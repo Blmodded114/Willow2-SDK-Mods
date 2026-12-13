@@ -1,11 +1,10 @@
 [project]
 name = "Limitless"
-version = "1.1"
+version = "1.2"
 authors = [{ name = "BlModded114" }]
 description = """
 You can customize how many points can go into skills, and how many skill points you gain per level.
 The increased points going into skills also applies to Class Mods.
-The possibilities are almost limitless
 """
 
 [project.urls]
